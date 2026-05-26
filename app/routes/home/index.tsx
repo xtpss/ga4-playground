@@ -21,10 +21,16 @@ export default function () {
             <p>View site introduction.</p>
           </div>
         </NavLink>
-        <NavLink to="/login">
+        <NavLink to="/auth/login">
           <div className="rounded-md bg-white p-8 shadow-md hover:bg-stone-100 hover:shadow-sm transition-colors h-full">
             <h3 className="text-xl font-semibold">Login</h3>
             <p>To access your account, please login.</p>
+          </div>
+        </NavLink>
+        <NavLink to="/auth/register">
+          <div className="rounded-md bg-white p-8 shadow-md hover:bg-stone-100 hover:shadow-sm transition-colors h-full">
+            <h3 className="text-xl font-semibold">Register</h3>
+            <p>Create a new account.</p>
           </div>
         </NavLink>
       </div>
